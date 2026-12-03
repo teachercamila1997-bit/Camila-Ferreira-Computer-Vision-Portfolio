@@ -18,5 +18,5 @@ through the AI program.
 
 ## Contact
 - Email: w216367915@student.hccs.edu
-- LinkedIn: linkedin.com/in/johnsmith
-- GitHub: github.com/john-smith
+- LinkedIn: 
+- GitHub:www.linkedin.com/in/camila-da-silva-ab4a66255
