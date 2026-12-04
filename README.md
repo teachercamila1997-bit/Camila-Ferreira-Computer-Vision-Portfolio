@@ -13,10 +13,7 @@ through the AI program.
 ## Computer Vision Project
 
 ### Computer Vision (ITAI 1378)
-- 
-- 
 
 ## Contact
 - Email: w216367915@student.hccs.edu
-- LinkedIn: 
-- GitHub:www.linkedin.com/in/camila-da-silva-ab4a66255
+- LinkedIn: www.linkedin.com/in/camila-da-silva-ab4a66255
