@@ -1,8 +1,7 @@
 # Camila Ferreira da Silva - Applied AI Portfolio
 
 ## About Me
-I am an Applied AI student at Houston City College. This portfolio showcases my journey 
-through the AI program.
+I am an Applied AI student at Houston City College. 
 
 ## Technical Skills
 - Python
